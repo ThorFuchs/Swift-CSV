@@ -6,12 +6,12 @@ Where Swift-CSV runs and how each platform is tested.
 
 | Platform | Status | CI |
 |---|---|---|
-| macOS 27+ | supported | `swift test` (debug and release), Xcode 27.2 |
-| iOS 27+ | supported | built with Xcode 27.2 (`generic/platform=iOS`); same code as macOS, tests not run on device |
+| macOS 15+ | supported | `swift test` (debug and release), Xcode 27.2 |
+| iOS 18+ | supported | built with Xcode 27.2 (`generic/platform=iOS`); same code as macOS, tests not run on device |
 | Linux x86_64 and arm64 | supported | `swift test` (debug and release), `swift:6.4.2` container |
 | WebAssembly (`wasm32-unknown-wasip1`) | supported | `swift test` (debug and release) under WasmKit, Swift 6.4.2 WASM SDK |
 
-The Apple deployment minimums remain macOS 27 and iOS 27. SwiftPM resolves Swift-JSON
+The Apple deployment minimums are macOS 15 and iOS 18, the same as Swift-JSON. SwiftPM resolves Swift-JSON
 at the package level; the `CSVJSON` product uses it. Linux and WASI have no SwiftPM
 platform entry. Swift 6.4 or later is required, in Swift 6 language mode.
 
