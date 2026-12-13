@@ -47,7 +47,7 @@ targets: [
 | Apple platforms | macOS 15, iOS 18 and later (the same floors as Swift-JSON); iOS is built in CI |
 | Linux | x86_64 and arm64 |
 | WebAssembly | `wasm32-unknown-wasip1` with the matching Swift.org WASM SDK |
-| Dependencies | `CSV`: standard library only. `CSVJSON`: [Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) 1.9.0..<1.11.0 (tested with 1.9.0 and 1.10.0) |
+| Dependencies | `CSV`: standard library only. `CSVJSON`: [Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) 1.9.0..<2.0.0 (tested with 1.9.0, 1.10.0, 1.11.0 and 1.12.1) |
 
 The `CSV` target does not import or link Swift-JSON. SwiftPM still resolves Swift-JSON
 for the package as a whole, because package dependencies are declared per package, not
