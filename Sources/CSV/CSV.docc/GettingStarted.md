@@ -6,7 +6,7 @@ Add the package, parse a file and handle errors.
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/ThorFuchs/Swift-CSV.git", .upToNextMinor(from: "0.1.2")),
+    .package(url: "https://github.com/ThorFuchs/Swift-CSV.git", from: "1.0.0"),
 ],
 targets: [
     .target(name: "App", dependencies: [
